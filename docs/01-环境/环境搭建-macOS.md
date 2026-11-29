@@ -142,7 +142,7 @@ Verilator 生成 `.vcd` / `.fst`，有几个选择：
 
 | 工具 | 平台 | 说明 |
 |---|---|---|
-| **Surfer** | macOS 原生 | 现代波形查看器，`brew install --cask surfer` 或官网下载，比 GTKWave 好用得多 |
+| **Surfer** | macOS 原生 | 现代波形查看器，官网下载（[surfer-project.org](https://surfer-project.org/)），比 GTKWave 好用得多 |
 | GTKWave | VM 内 / Mac 版 | 老牌，能用 |
 | VS Code + WaveTrace 插件 | 跨平台 | 轻量，适合快速看几条信号 |
 

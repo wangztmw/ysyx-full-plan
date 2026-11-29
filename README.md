@@ -102,6 +102,16 @@ open docs/01-环境/环境搭建-macOS.md
 git add -A && git commit -m "log: F3 译码器实验完成" && git push
 ```
 
+或者用 Makefile（等价，更短）：
+
+```bash
+make log T="F3 组合逻辑：译码器"   # 生成学习记录
+make status                       # 看门禁与勾选进度
+make env                          # 环境自检（工具链是否齐全）
+make check                        # 流片前自检（锁存器/命名/CSR）
+make push                         # 提交并推送
+```
+
 ---
 
 ## 我会在什么节点做什么
