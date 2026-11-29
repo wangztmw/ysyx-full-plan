@@ -1,0 +1,31 @@
+{
+  "name": "ysyx-full-plan",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "mshr-h.veriloghdl",
+        "wavetrace.wavetrace",
+        "yzhang.markdown-all-in-one",
+        "davidanson.vscode-markdownlint",
+        "eamodio.gitlens"
+      ],
+      "settings": {
+        "editor.rulers": [100],
+        "files.trimTrailingWhitespace": true,
+        "files.insertFinalNewline": true,
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/ysyx-src,target=/src,type=bind,consistency=cached"
+  ],
+  "remoteUser": "dev",
+  "postCreateCommand": "verilator --version && yosys -V && echo '✅ ysyx 环境就绪'",
+  "forwardPorts": []
+}
